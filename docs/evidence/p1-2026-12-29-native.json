@@ -1,0 +1,711 @@
+{
+  "schema": "virtumon.p1.v1",
+  "started_utc": "2026-12-29T20:24:28.465903+00:00",
+  "outcome": "pass",
+  "capture_backend": "GDI screen BitBlt to top-down 32-bit DIB",
+  "input_backend": "Win32 SendInput",
+  "results": [
+    {
+      "role": "physical",
+      "display": {
+        "device": "\\\\.\\DISPLAY1",
+        "x": 0,
+        "y": 0,
+        "width": 2560,
+        "height": 1600,
+        "primary": true
+      },
+      "native_identity": {
+        "adapter": [
+          {
+            "name": "\\\\.\\DISPLAY1",
+            "description": "NVIDIA GeForce RTX 5090 Laptop GPU",
+            "id": "",
+            "flags": 5
+          }
+        ],
+        "monitor": [
+          {
+            "name": "\\\\.\\DISPLAY1\\Monitor0",
+            "description": "Generic PnP Monitor",
+            "id": "AUOC5AC",
+            "flags": 3
+          }
+        ]
+      },
+      "owned": null,
+      "outcome": "pass",
+      "virtual_desktop_rect": [
+        0,
+        0,
+        3640,
+        1920
+      ],
+      "frames": [
+        {
+          "size": [
+            2560,
+            1600
+          ],
+          "stage": 0,
+          "expected_rgb": [
+            [
+              224,
+              48,
+              64
+            ],
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ]
+          ],
+          "observed_rgb": [
+            [
+              224,
+              48,
+              64
+            ],
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ]
+          ],
+          "bgra_sha256": "020d8b790813c1f61f692ac57672bd915c3458853f30582004173a6c499a5110"
+        },
+        {
+          "size": [
+            2560,
+            1600
+          ],
+          "stage": 1,
+          "expected_rgb": [
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ],
+            [
+              224,
+              48,
+              64
+            ]
+          ],
+          "observed_rgb": [
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ],
+            [
+              224,
+              48,
+              64
+            ]
+          ],
+          "bgra_sha256": "bdac4fc9b77237dfc0dc94d5bcbced8eaa422b0182830cc01835be411076fd66"
+        }
+      ],
+      "corners": [
+        {
+          "corner": "top_left",
+          "outcome": "pass",
+          "frame_pixel": [
+            40,
+            40
+          ],
+          "expected_desktop_pixel": [
+            40,
+            40
+          ],
+          "normalized": [
+            729,
+            1382
+          ],
+          "cursor_desktop_pixel": [
+            40,
+            40
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                40,
+                40
+              ]
+            ],
+            [
+              514,
+              [
+                40,
+                40
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "top_right",
+          "outcome": "pass",
+          "frame_pixel": [
+            2519,
+            40
+          ],
+          "expected_desktop_pixel": [
+            2519,
+            40
+          ],
+          "normalized": [
+            45362,
+            1382
+          ],
+          "cursor_desktop_pixel": [
+            2519,
+            40
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                2519,
+                40
+              ]
+            ],
+            [
+              514,
+              [
+                2519,
+                40
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "bottom_left",
+          "outcome": "pass",
+          "frame_pixel": [
+            40,
+            1559
+          ],
+          "expected_desktop_pixel": [
+            40,
+            1559
+          ],
+          "normalized": [
+            729,
+            53230
+          ],
+          "cursor_desktop_pixel": [
+            40,
+            1559
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                40,
+                1559
+              ]
+            ],
+            [
+              514,
+              [
+                40,
+                1559
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "bottom_right",
+          "outcome": "pass",
+          "frame_pixel": [
+            2519,
+            1559
+          ],
+          "expected_desktop_pixel": [
+            2519,
+            1559
+          ],
+          "normalized": [
+            45362,
+            53230
+          ],
+          "cursor_desktop_pixel": [
+            2519,
+            1559
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                2519,
+                1559
+              ]
+            ],
+            [
+              514,
+              [
+                2519,
+                1559
+              ]
+            ]
+          ]
+        }
+      ],
+      "app_client_rect": [
+        0,
+        0,
+        2560,
+        1600
+      ],
+      "app_dpi": 96,
+      "keyboard": {
+        "virtual_key": 119,
+        "outcome": "pass",
+        "app_events": [
+          [
+            256,
+            119
+          ],
+          [
+            257,
+            119
+          ]
+        ]
+      }
+    },
+    {
+      "role": "sudo_vda",
+      "display": {
+        "device": "\\\\.\\DISPLAY28",
+        "x": 2560,
+        "y": 0,
+        "width": 1080,
+        "height": 1920,
+        "primary": false
+      },
+      "native_identity": {
+        "adapter": [
+          {
+            "name": "\\\\.\\DISPLAY28",
+            "description": "SudoMaker Virtual Display Adapter",
+            "id": "",
+            "flags": 1
+          }
+        ],
+        "monitor": [
+          {
+            "name": "\\\\.\\DISPLAY28\\Monitor0",
+            "description": "Generic PnP Monitor",
+            "id": "SMKD1CE",
+            "flags": 3
+          }
+        ]
+      },
+      "owned": {
+        "name": "p1-daf2239e0f",
+        "id": "[temporary UUID]",
+        "backend": "sudovda",
+        "width": 1080,
+        "height": 1920,
+        "refresh_hz": 60.0,
+        "status": "active",
+        "device": "\\\\.\\DISPLAY28",
+        "x": 2560,
+        "y": 0,
+        "primary": false
+      },
+      "outcome": "pass",
+      "virtual_desktop_rect": [
+        0,
+        0,
+        3640,
+        1920
+      ],
+      "frames": [
+        {
+          "size": [
+            1080,
+            1920
+          ],
+          "stage": 0,
+          "expected_rgb": [
+            [
+              224,
+              48,
+              64
+            ],
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ]
+          ],
+          "observed_rgb": [
+            [
+              224,
+              48,
+              64
+            ],
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ]
+          ],
+          "bgra_sha256": "fcf3fe3ec781bb8cda1ae349b13094d3b4d62dce902b357ede02cfe5d202b964"
+        },
+        {
+          "size": [
+            1080,
+            1920
+          ],
+          "stage": 1,
+          "expected_rgb": [
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ],
+            [
+              224,
+              48,
+              64
+            ]
+          ],
+          "observed_rgb": [
+            [
+              48,
+              188,
+              80
+            ],
+            [
+              48,
+              96,
+              224
+            ],
+            [
+              232,
+              176,
+              48
+            ],
+            [
+              224,
+              48,
+              64
+            ]
+          ],
+          "bgra_sha256": "509c89efbe299da192b3c269a92b8ff1ce93fd4db64b6321c119fc6d4000a237"
+        }
+      ],
+      "corners": [
+        {
+          "corner": "top_left",
+          "outcome": "pass",
+          "frame_pixel": [
+            40,
+            40
+          ],
+          "expected_desktop_pixel": [
+            2600,
+            40
+          ],
+          "normalized": [
+            46820,
+            1382
+          ],
+          "cursor_desktop_pixel": [
+            2600,
+            40
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                40,
+                40
+              ]
+            ],
+            [
+              514,
+              [
+                40,
+                40
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "top_right",
+          "outcome": "pass",
+          "frame_pixel": [
+            1039,
+            40
+          ],
+          "expected_desktop_pixel": [
+            3599,
+            40
+          ],
+          "normalized": [
+            64806,
+            1382
+          ],
+          "cursor_desktop_pixel": [
+            3599,
+            40
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                1039,
+                40
+              ]
+            ],
+            [
+              514,
+              [
+                1039,
+                40
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "bottom_left",
+          "outcome": "pass",
+          "frame_pixel": [
+            40,
+            1879
+          ],
+          "expected_desktop_pixel": [
+            2600,
+            1879
+          ],
+          "normalized": [
+            46820,
+            64153
+          ],
+          "cursor_desktop_pixel": [
+            2600,
+            1879
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                40,
+                1879
+              ]
+            ],
+            [
+              514,
+              [
+                40,
+                1879
+              ]
+            ]
+          ]
+        },
+        {
+          "corner": "bottom_right",
+          "outcome": "pass",
+          "frame_pixel": [
+            1039,
+            1879
+          ],
+          "expected_desktop_pixel": [
+            3599,
+            1879
+          ],
+          "normalized": [
+            64806,
+            64153
+          ],
+          "cursor_desktop_pixel": [
+            3599,
+            1879
+          ],
+          "app_events": [
+            [
+              513,
+              [
+                1039,
+                1879
+              ]
+            ],
+            [
+              514,
+              [
+                1039,
+                1879
+              ]
+            ]
+          ]
+        }
+      ],
+      "app_client_rect": [
+        2560,
+        0,
+        1080,
+        1920
+      ],
+      "app_dpi": 96,
+      "keyboard": {
+        "virtual_key": 119,
+        "outcome": "pass",
+        "app_events": [
+          [
+            256,
+            119
+          ],
+          [
+            257,
+            119
+          ]
+        ]
+      }
+    }
+  ],
+  "build": {
+    "cloud_review_base": "bff221ad7a22184a4b68564ead4294d0f6684b50",
+    "checkout_head": "bff221ad7a22184a4b68564ead4294d0f6684b50",
+    "checkout_status": "?? docs/evidence/p1-windows-acceptance.md\n?? tests/test_p1_capture_windows.py\n?? tools/p1_capture_windows.py",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "interpreter": "[venv]\\Scripts\\python.exe",
+    "windows": "10.0.26300",
+    "host": "[redacted]",
+    "machine": "AMD64",
+    "package": {
+      "version": "0.2.0a1",
+      "path": "[venv]\\Lib\\site-packages\\virtumon",
+      "python_sources": {
+        "__init__.py": "750bd319b6fe432e0ccb8e7093546e3daee4848fe33174cbedfd59456a393d3c",
+        "__main__.py": "d011c0ec2d5fce7c8b4c77c1602aa94ce57fd1c8bfdea20cc05190c4fb3db022",
+        "_agent.py": "7677dff913d05e89044d6f384fe38d1dbab800a42de4f47e198e9c80f5e5b0bb",
+        "agent.py": "4b0b1c051b56f2a13bb34cbd682ffc92e1c4383cd7b29cfbbca405d2a7fc5464",
+        "backends/__init__.py": "c2d734d77343ac49b7ee976eddd744ed4bb771d0d84c5d3d379f10acd430c39a",
+        "backends/sudovda.py": "3ea3d6762b6ebf19653cef2183fedbf4ee7a602a5e1345fd60a1349093bb64c4",
+        "cli.py": "d13fca0a316bfccd9149eeafb5209b078e7a7d0a76da72898442c37d9eaad4dc",
+        "displays.py": "c1225a5ea0fc540dd01c2c512c8708b47660be89679836fac347e57fd00480dc",
+        "managed.py": "c3e43ffc2fd58fd1a6ccb3027bd6d15ceffc39b11aefc5f3ae55bfedb8a81207",
+        "state.py": "9ae27e0276de298598a7ec65ad2873c0f0190208acdba06c0d92d8060820d227",
+        "windows_clone.py": "11657386a9df6b1d592df1a833c869132a8e07b4002b80354d50ec980524c630",
+        "windows_diagnostics.py": "e5a86a7e00cecbeee93ee8caf7e953080a2431222f137d1b91a75f9373286403",
+        "windows_layout.py": "1e0459d43e89b63808c24cbfb07fa67b756bec0adc6a3c052af1a05697216027",
+        "windows_multi.py": "360119b183a5551c85cdb00cb9cc28fa62555a1777b17e5c41b87a9e41cab411",
+        "windows_removal.py": "7faffe8fbf8344650d7ac7b63e1cf53a4ab1ef0102ac1973144da41cac867896"
+      }
+    },
+    "scripts_sha256": {
+      "p1_capture_windows.py": "029979f16221eef00575b5370275af91ecab82638119758c892a09e86d3004d8",
+      "reliability_windows.py": "14bf8693d085a60e7602d3f88d70f15a0939aed6d45fa834c8eb248b41368c51"
+    }
+  },
+  "driver_doctor": "Virtumon 0.2.0a1\nPlatform: Windows 11 (AMD64)\nPython: 3.13.5\nDisplay discovery: OK (2 active display(s))\nVirtual monitor creation: SudoVDA driver available\nDriver protocol: 0.2.1; watchdog: 3 seconds\nAgent: running; heartbeat ok; 1 managed monitor(s)",
+  "active_displays": [
+    {
+      "device": "\\\\.\\DISPLAY1",
+      "x": 0,
+      "y": 0,
+      "width": 2560,
+      "height": 1600,
+      "primary": true
+    },
+    {
+      "device": "\\\\.\\DISPLAY28",
+      "x": 2560,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "primary": false
+    }
+  ],
+  "managed_displays": [
+    {
+      "name": "p1-daf2239e0f",
+      "id": "[temporary UUID]",
+      "backend": "sudovda",
+      "width": 1080,
+      "height": 1920,
+      "refresh_hz": 60.0,
+      "status": "active",
+      "device": "\\\\.\\DISPLAY28",
+      "x": 2560,
+      "y": 0,
+      "primary": false
+    }
+  ],
+  "finished_utc": "2026-12-29T20:25:07.959801+00:00"
+}
